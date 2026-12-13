@@ -16,7 +16,7 @@ cask "wu" do
   end
 
   auto_updates true
-  depends_on macos: :catalina
+  depends_on :macos
 
   app "Wu.app"
   binary "#{appdir}/Wu.app/Contents/MacOS/cli", target: "wu"
